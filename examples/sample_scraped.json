@@ -1,0 +1,29 @@
+[
+  {
+    "shop_name": "DemoShop Alpha",
+    "shop_origin": "跨境店",
+    "phone": "138-0013-8000",
+    "email": "demo.alpha@example.com",
+    "company_name": "Demo Alpha Trading Co., Ltd.",
+    "address": "100 Example Rd, Shenzhen, Guangdong, China",
+    "store_url": "https://shop.tiktok.com/us/store/shop/1000000000000000001"
+  },
+  {
+    "shop_name": "DemoShop Beta",
+    "shop_origin": "本土店",
+    "phone": "+1 (555) 010-0123",
+    "email": "founder@demoshopbeta.example",
+    "company_name": "",
+    "address": "200 Sample Ave, Austin, Texas, 78701, United States",
+    "store_url": "https://shop.tiktok.com/us/store/shop/1000000000000000002"
+  },
+  {
+    "shop_name": "DemoShop Gamma",
+    "shop_origin": "本土店",
+    "phone": "",
+    "email": "",
+    "company_name": "",
+    "address": "",
+    "store_url": "https://shop.tiktok.com/us/store/shop/1000000000000000003"
+  }
+]

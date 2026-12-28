@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local business data (never commit real merchant contacts or Feishu exports)
+*.csv
+*.xlsx
+*.json
+!examples/*.csv
+!examples/*.json
+out/
+scratch/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
